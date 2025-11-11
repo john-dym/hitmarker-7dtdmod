@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+    <Name value="HitMarker"/>
+    <DisplayName value="Simple Hit Marker"/>
+    <Version value="1.0.0"/>
+    <Description value="Adds hit and kill markers"/>
+    <Author value="MutedFury"/>
+    <Website value=""/>
+</xml>
